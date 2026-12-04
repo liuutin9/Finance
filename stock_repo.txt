@@ -2,15 +2,15 @@
     "TW": {
         "006208": {
             "Name": "富邦台50",
-            "CurrentPrice": 223.25,
-            "YesterdayPrice": 219.5,
+            "CurrentPrice": 217.3,
+            "YesterdayPrice": 223.25,
             "Shares": 945,
             "Cost": 107.26
         },
         "2890": {
             "Name": "永豐金",
-            "CurrentPrice": 39.0,
-            "YesterdayPrice": 38.0,
+            "CurrentPrice": 40.0,
+            "YesterdayPrice": 39.0,
             "Shares": 5682,
             "Cost": 17.52
         }
@@ -18,15 +18,15 @@
     "US": {
         "VT": {
             "Name": "Vanguard Total World Stock ETF",
-            "CurrentPrice": 5021.41596,
-            "YesterdayPrice": 5019.11135,
+            "CurrentPrice": 5043.833699999999,
+            "YesterdayPrice": 5035.5759499999995,
             "Shares": 52.68785,
             "Cost": 3683.04
         },
         "VOO": {
             "Name": "Vanguard S&P 500 ETF",
-            "CurrentPrice": 22338.584730000002,
-            "YesterdayPrice": 22360.31391,
+            "CurrentPrice": 22443.903879999998,
+            "YesterdayPrice": 22433.664269999997,
             "Shares": 1.21701,
             "Cost": 22457.56
         }
