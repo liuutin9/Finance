@@ -49,7 +49,7 @@
             "CurrentPrice": 21779.9181352,
             "YesterdayPrice": 22058.418980000002,
             "Shares": 1.47209,
-            "Cost": 27073.36
+            "Cost": 22382.16
         }
     }
 }
