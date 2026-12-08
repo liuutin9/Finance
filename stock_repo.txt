@@ -4,15 +4,36 @@
             "Name": "富邦台50",
             "CurrentPrice": 206.3,
             "YesterdayPrice": 217.3,
-            "Shares": 945,
-            "Cost": 107.26
+            "Shares": 959,
+            "Cost": 108.75
         },
         "2890": {
             "Name": "永豐金",
             "CurrentPrice": 38.95,
             "YesterdayPrice": 40.0,
-            "Shares": 5682,
-            "Cost": 17.52
+            "Shares": 5705,
+            "Cost": 17.60
+        },
+        "2881": {
+            "Name": "富邦金",
+            "CurrentPrice": 126.00,
+            "YesterdayPrice": 125.50,
+            "Shares": 158,
+            "Cost": 126.68
+        },
+        "2885": {
+            "Name": "元大金",
+            "CurrentPrice": 61.70,
+            "YesterdayPrice": 61.30,
+            "Shares": 325,
+            "Cost": 61.49
+        },
+        "2891": {
+            "Name": "中信金",
+            "CurrentPrice": 61.60,
+            "YesterdayPrice": 61.50,
+            "Shares": 324,
+            "Cost": 61.78
         }
     },
     "US": {
@@ -27,8 +48,8 @@
             "Name": "Vanguard S&P 500 ETF",
             "CurrentPrice": 21779.9181352,
             "YesterdayPrice": 22058.418980000002,
-            "Shares": 1.21701,
-            "Cost": 22457.56
+            "Shares": 1.47209,
+            "Cost": 27073.36
         }
     }
 }
