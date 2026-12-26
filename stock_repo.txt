@@ -39,15 +39,15 @@
     "US": {
         "VT": {
             "Name": "Vanguard Total World Stock ETF",
-            "CurrentPrice": 4978.699879999999,
-            "YesterdayPrice": 4944.721209999999,
+            "CurrentPrice": 4977.794359999999,
+            "YesterdayPrice": 4943.821869999999,
             "Shares": 52.68785,
             "Cost": 3683.04
         },
         "VOO": {
             "Name": "Vanguard S&P 500 ETF",
-            "CurrentPrice": 22454.952519999995,
-            "YesterdayPrice": 22280.44071,
+            "CurrentPrice": 22450.868439999995,
+            "YesterdayPrice": 22276.388369999997,
             "Shares": 1.47209,
             "Cost": 22382.16
         }
